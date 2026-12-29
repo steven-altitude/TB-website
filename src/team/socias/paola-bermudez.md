@@ -24,8 +24,8 @@ bio_es: Abogada con amplia trayectoria en arbitraje nacional e internacional,
   procesos de due diligence robustos y acompañamiento legal en inversiones. Como
   articulista académica, aporta una visión técnica actualizada sobre transición
   energética y transparencia institucional. Es Árbitra del Centro de Arbitraje y
-  Mediación de la UEES, así como docente de Métodos Alternativos de Resolución
-  de Conflictos en la Universidad Hemisferios.
+  Mediación de la UEES, así como docente de Negociación y Mediación en la
+  Universidad Hemisferios.
 bio_en: Attorney with extensive experience in national and international
   arbitration, complex litigation, and strategic advisory in telecommunications,
   energy, and infrastructure. Her regulated-sector expertise includes managing
@@ -39,7 +39,7 @@ bio_en: Attorney with extensive experience in national and international
   support for investments. As an academic author, she contributes an up-to-date
   technical perspective on energy transition and institutional transparency.
   Arbitrator at the UEES Arbitration and Mediation Center and Lecturer in
-  Alternative Dispute Resolution at Universidad Hemisferios.
+  Mediation and Negotiation at Universidad Hemisferios.
 formacion_es:
   - Máster en Derecho del Estado, mención Regulación Minera, Petrolera y
     Energética – Universidad Externado de Colombia
